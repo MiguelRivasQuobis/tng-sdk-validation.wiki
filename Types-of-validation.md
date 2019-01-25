@@ -8,7 +8,8 @@ Some of these types of validation must be chosen in order to run the validator, 
 The function validation implies the lowest part of the hierarchy, the 'network function', they can be **virtual network function (VNF)** or **cloudnative network function (CNF)**. It is possible to validate a individual file or validate all the descriptors in a folder.
 
 The syntax is the following.
-`tng-sdk-validate --function path/to/function_folder` --dext yml 
+
+`tng-sdk-validate --function path/to/function_folder --dext descriptor_extension`
 
 ## Project descriptor validation
 If `--project` is used  all the descriptors will be validate, i.e. first of all the service descriptor
