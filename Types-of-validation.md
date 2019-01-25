@@ -11,5 +11,9 @@ The syntax is the following.
 
 `tng-sdk-validate --function path/to/function_folder --dext descriptor_extension`
 
+In the case of individual validation the syntax does not change
+
+`tng-sdk-validate --function path/to/function.yml --dext descriptor_extension`
+
 ## Project descriptor validation
 If `--project` is used  all the descriptors will be validate, i.e. first of all the service descriptor
