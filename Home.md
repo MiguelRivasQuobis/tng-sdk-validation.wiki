@@ -1,3 +1,1 @@
-# Validator wiki
-The goal of the project is to implement a tool which is able to validate... It is important remark that the tool validates project descriptors, function descriptors or service descriptor but, for convenience, it will be made a notation abuse, the sentence "project/service/function descriptor validation" will be substituted by project/service/function validation.
-[Types of validation](https://github.com/MiguelRivasQuobis/tng-sdk-validation/wiki/Types-of-validation)
+welcome to this wiki!
