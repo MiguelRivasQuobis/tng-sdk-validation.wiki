@@ -11,6 +11,7 @@ Check the following errors
 * There are connection_points which are  undeclared but are used
 * There are duplicated connection_points
 * There are undefined connection_points (searching the difference between them)
+
 Check the following warnings
 * VDU image reference in the descriptor is not found/accesible
 * There are unnused connection_points
