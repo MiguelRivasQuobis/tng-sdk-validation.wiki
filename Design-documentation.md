@@ -31,5 +31,32 @@ Check the following errors
 * The steps section are missing
 
 ## Service descriptor validation
+The service descriptors are related with the function descriptor, in some way, NSD descriptors "contains", the entities defined by the function descriptors, so when the integrity and topology validation is invoked, it is necessary to make the same validation in the function descriptors and, only in the case all descriptors are OK, the validation will pass, otherwise some error will be shown.
 ### Syntax
-In the case of 
+If syntax validation is invoked, only the NSD descriptor will be checked. As in the previous cases, syntax validation only compare a particular schema with the NSD descriptor searching differences in the structure or in the parameters of the descriptor.
+### Integrity
+The errors which the validator considers are:
+* Referenced function does not exist
+* Invalid function
+* Bad secction connection_points
+* Bad section virtual links
+* Use of undeclared connection point
+* There are undeclared connection points
+* There are undefined connection points
+* Error in the building of the topology graph
+* Error in section forwading_graphs
+* Connection point in forwarding graph not defined
+* Invalid forwarding path (due to topology)
+* Forwarding path contains a link between interfaces of the same VNF
+* Forwarding path is disrupted
+* Loops found in the topology
+* There are loops in the topology
+
+The warnings which the validator considers are:
+* There are unused connection points
+* There are unnused vnfd CP
+* Topology graph is disconnected
+* Duplicate position index in forwardng graph
+* Odd number of connection points in forwarding graph
+* Cycles found in forwarding path
+
