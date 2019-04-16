@@ -64,3 +64,6 @@ The warnings which the validator considers are:
 * Topology graph is disconnected
 * Cycles found in forwarding path
 * There are unused vnfd connection points
+
+## Project descriptors validation
+Currently, this type of validation seems the **service validation**, if syntax level is chosen, the validator will validate only the NSD. If higher validation leves are chosen, as in the service case, the validate will be done in all descriptors. 
