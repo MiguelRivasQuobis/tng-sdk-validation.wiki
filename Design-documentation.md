@@ -1,16 +1,21 @@
 # Design documentation
 The SDK validation tool performs a validation of different descriptors: function, test, service and project. Moreover, it validate correct construction of them in four leves: syntax, integrity, topology and custom rules.
+In all the cases, the syntax level is related with these schema descriptors, in other words, the syntax level will compare that the descriptor follows the structure of the schema. This schemas defines all the sections which must be contain in a particular descriptor, so when in this section it is refeared some particular section, that section should be explained in the schemas repository.
+
+At the same time, the validation process doen not only rise errors, it will show warnings too, in that case the descriptor will be OK although that errors will appear.
 
 ## Function descriptor validation
 ### Syntax
 It compares the function descriptor against the schema referenced in the descriptor. If all the fields are OK, it will pass the validation otherwise it will show an error. 
+
 ### Integrity
+
 Check the following errors
-* Connection_points section does not exist
-* Virtual_unit section does not exist
-* There are connection_points which are  undeclared but are used
-* There are duplicated connection_points
-* There are undefined connection_points (searching the difference between them)
+* 'Virtual deployment unit' (VDU)/'cloudnative deployment unit' (CDU)  sections do not exist
+* 'Connection points' (CP) section does not exist in some VDU or CDU
+* There are CPs which are  undeclared but are used
+* There are duplicated two (or more) CP with the same ID.
+> The ID can be reused among several VDU or CDU, i.e. it is possible vdu1:example1 and vdu2:example1.
 
 Check the following warnings
 * VDU image reference in the descriptor is not found/accesible
@@ -34,6 +39,7 @@ Check the following errors
 The service descriptors are related with the function descriptor, in some way, NSD descriptors "contains", the entities defined by the function descriptors, so when the integrity and topology validation is invoked, it is necessary to make the same validation in the function descriptors and, only in the case all descriptors are OK, the validation will pass, otherwise some error will be shown.
 ### Syntax
 If syntax validation is invoked, only the NSD descriptor will be checked. As in the previous cases, syntax validation only compare a particular schema with the NSD descriptor searching differences in the structure or in the parameters of the descriptor.
+
 ### Integrity
 The errors which the validator considers are:
 * Referenced function does not exist
