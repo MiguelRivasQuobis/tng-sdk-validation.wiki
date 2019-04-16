@@ -15,7 +15,7 @@ Check the following errors
 * 'Connection points' (CP) section does not exist in some VDU or CDU
 * There are CPs which are  undeclared but are used
 * There are duplicated two (or more) CP with the same ID.
-> The ID can be reused among several VDU or CDU, i.e. it is possible vdu1:example1 and vdu2:example1.
+  * The ID can be reused among several VDU or CDU, i.e. it is possible vdu1:example1 and vdu2:example1.
 
 Check the following warnings
 * VDU image reference in the descriptor is not found/accesible
