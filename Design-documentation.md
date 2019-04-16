@@ -43,20 +43,24 @@ The errors which the validator considers are:
 * Use of undeclared connection point
 * There are undeclared connection points
 * There are undefined connection points
-* Error in the building of the topology graph
-* Error in section forwading_graphs
-* Connection point in forwarding graph not defined
-* Invalid forwarding path (due to topology)
-* Forwarding path contains a link between interfaces of the same VNF
-* Forwarding path is disrupted
-* Loops found in the topology
-* There are loops in the topology
 
 The warnings which the validator considers are:
 * There are unused connection points
-* There are unnused vnfd CP
-* Topology graph is disconnected
-* Duplicate position index in forwardng graph
-* Odd number of connection points in forwarding graph
-* Cycles found in forwarding path
 
+### Topology
+The errors which the validator considers are:
+* Failed to build topology graph
+* Bad section forwarding graphs
+* Connection point in forwarding graph not defined
+* Duplicate position index in forwarding graph
+* Odd number of connection points in forwarding graph
+* Invalid forwarding path (due to topology)
+* Forwarding path contains a link between interfaces of the same VNF
+* Forwarding path is disrupted
+* Loops found in topology
+* There are disconnected vnfd (i.e. all connection points are unnused)
+
+The warnings which the validator considers are:
+* Topology graph is disconnected
+* Cycles found in forwarding path
+* There are unused vnfd connection points
