@@ -1,4 +1,5 @@
 ![](https://raw.githubusercontent.com/wiki/sonata-nfv/tng-api-gtw/images/sonata-5gtango-logo-500px.png)
+
 Welcome to tng-sdk-validate wiki. It provides futher details about:
 * Initial points
   * Validator
