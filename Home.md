@@ -1,1 +1,1 @@
-welcome to this wiki!
+![](https://raw.githubusercontent.com/wiki/sonata-nfv/tng-api-gtw/images/sonata-5gtango-logo-500px.png)
