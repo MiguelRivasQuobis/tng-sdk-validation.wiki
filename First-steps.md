@@ -1,0 +1,3 @@
+Network function virtualization (NFV) is a network architecture concept which tries to substitute the hardware devices using software in a virtual machine. That allows multiple network functions in a same server, for instance; routers, switches, firewalls... If all of them were **virtualized**, they could be run in the same computer.
+
+Virtualized network functions are composed by entities which can be either minimum element or formed by the union of multiple entities. For example, the minimal unit are de **virtual deployment units (VDU)** which are contained in other subset of entities called **virtual network function (VNF)**,at the same time, a set of VNF can form a superior entity called **network service (NS)**.  
