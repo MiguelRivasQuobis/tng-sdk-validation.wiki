@@ -8,4 +8,4 @@ jsonschema.validate(descriptor, schema)
 Currently, the validator supports the following types.
 * Virtual Network Function Descriptors ([VNFD](https://github.com/sonata-nfv/tng-schema/blob/master/function-descriptor/vnfd-schema.yml)).
 * Network Service Descriptors ([NSD](https://github.com/sonata-nfv/tng-schema/blob/master/service-descriptor/nsd-schema.yml)).
-* Tests descriptors (https://github.com/sonata-nfv/tng-schema/blob/master/test-descriptor/test-descriptor-schema.yml).
+* Tests descriptors ([TSTD]https://github.com/sonata-nfv/tng-schema/blob/master/test-descriptor/test-descriptor-schema.yml).
