@@ -64,3 +64,4 @@ Due to the fact that the services can be formed by VNF, the validator must check
 * Missing steps in phases
 
 ## Project validation
+If project validation is request, the validator can show any error of the previous cases. If syntax level is chosen, only the NSD will check.
