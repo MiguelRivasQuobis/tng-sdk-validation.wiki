@@ -8,5 +8,7 @@ Every virtualized network function is represented by a file called **descriptor*
 
 The descriptors are created by the user and it is possible that they have some problem, so it is necessary to check all the parts of them are correct. This is the function of the validator, checking all the fields of the descriptor searching either errors or some parts which can cause problems.
 
+The validator implements four validation levels: syntax, integrity, topology and custom rules. This levels can be used to check the correct form of the descriptors, if there are either errors or warnings, the validator will show them to allow the user corrects them.
+
  
  
