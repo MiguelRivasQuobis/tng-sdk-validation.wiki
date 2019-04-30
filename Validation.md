@@ -21,7 +21,7 @@ connection_points:
 
 * **Custom rules (-c)**: With the custom rules, the user can create requirements which must be acomplished by the descriptors. For example, memory, badwidth, number of CPUs...
 
-*`Note:` If parameter level is missing (-s|-i|-t|-c), the validator will use -t as default mode. 
+* `Note:` If parameter level is missing (-s|-i|-t|-c), the validator will use -t as default mode. 
 # Types of validation
 The syntax validation is the same for all descriptors. Moreover, there are only one possible error: _Syntax is not OK_.
 ## Funtion Validation
