@@ -20,11 +20,8 @@ Replacing schema file '/home/quobis/.tng-schema/function-descriptor/vnfd-schema.
 Replacing schema file '/home/quobis/.tng-schema/test-descriptor/test-schema.yml'
 
 #Example without connectivity
-There has had a problem in the connection and is not possible reload the schema.
-It will be used the stored schema in /home/quobis/.tng-schema/service-descriptor/nsd-schema.yml
-There has had a problem in the connection and is not possible reload the schema.
-It will be used the stored schema in /home/quobis/.tng-schema/function-descriptor/vnfd-schema.yml
-There has had a problem in the connection and is not possible reload the schema.
-It will be used the stored schema in /home/quobis/.tng-schema/test-descriptor/test-schema.yml
+There has had a problem in the connection and is not possible reload the schema. It will be used the stored schema in /home/quobis/.tng-schema/service-descriptor/nsd-schema.yml
+There has had a problem in the connection and is not possible reload the schema. It will be used the stored schema in /home/quobis/.tng-schema/function-descriptor/vnfd-schema.yml
+There has had a problem in the connection and is not possible reload the schema. It will be used the stored schema in /home/quobis/.tng-schema/test-descriptor/test-schema.yml
 
 ```
