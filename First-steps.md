@@ -10,5 +10,5 @@ The descriptors are created by the user and it is possible that they have some p
 
 The validator implements four validation levels: syntax, integrity, topology and custom rules. This levels can be used to check the correct form of the descriptors, if there are either errors or warnings, the validator will show them to allow the user corrects them.
 
-This statement: `tng-sdk-validate` is used to invoke the validator. 
+Use tng-sdk-validate -h to see more options.
  
