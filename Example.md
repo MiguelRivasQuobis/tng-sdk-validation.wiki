@@ -6,7 +6,6 @@ In this example, it will be used the the **project** option of the `tng-sdk-vali
 * [Examples of project](https://github.com/sonata-nfv/tng-schema/tree/master/package-specification/example-projects)
 
 ## Validator response
-It is possible choose 
 ```
 tng-sdk-validate -t --project 5gtango-ns-project-example/ 
 ```
