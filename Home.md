@@ -5,7 +5,7 @@ Welcome to tng-sdk-validate wiki. It provides futher details about:
   * [First steps](https://github.com/MiguelRivasQuobis/tng-sdk-validation/wiki/First-steps)
   * [Schemas](https://github.com/MiguelRivasQuobis/tng-sdk-validation/wiki/Schemas)
 * Descriptor management
-  * Example
+  * [Example](https://github.com/MiguelRivasQuobis/tng-sdk-validation/wiki/Example)
   * Syntax validation
   * Integrity validation
   * Topology validation
