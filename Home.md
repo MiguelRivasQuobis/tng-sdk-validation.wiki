@@ -6,9 +6,6 @@ Welcome to tng-sdk-validate wiki. It provides futher details about:
   * [Schemas](https://github.com/MiguelRivasQuobis/tng-sdk-validation/wiki/Schemas)
 * Descriptor management
   * [Example](https://github.com/MiguelRivasQuobis/tng-sdk-validation/wiki/Example)
-  * Syntax validation
-  * Integrity validation
-  * Topology validation
-  * Custom validation
+  * [Validation](https://github.com/MiguelRivasQuobis/tng-sdk-validation/wiki/Validation)
 * Docker deployment
 * API mode
