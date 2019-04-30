@@ -1,7 +1,8 @@
 # Schemas
 Every descriptor must follow a particular **schema**. All of the schemas can be found [here](https://github.com/sonata-nfv/tng-schema). If new types are included, they will be included in that folder.
 
-The schemas works as base of the descriptors, they restrict the fields which the descriptor must contain. The library **jsonschema** is used to validate the correct form of the descriptors. Although the descriptors are in YAML format, it is possible to validate them with jsonschema because JSON is a subset of YAML.
+The schemas works as base of the descriptors, they restrict the fields which the descriptor must contain. The library **jsonschema** is used to validate the correct form of the descriptors. Although the descriptors are in YAML format, it is possible to validate them with jsonschema because JSON is a subset of YAML. 
+This is the **syntax validation**, checking the descriptors to ensure they follow the schemas.
 ```
 jsonschema.validate(descriptor, schema)
 ```
