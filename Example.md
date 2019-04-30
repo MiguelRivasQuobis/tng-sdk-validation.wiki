@@ -1,0 +1,2 @@
+# Example
+In this example, it will be used the the **project** option of the `tng-sdk-validate` tool. The validator can be applied to individual descriptors but, when `tng-sdk-validate --project <path/to/project_root>` is run, the tool will validate a complete project. The root must contain a `project.yml` file, which contains the path to every descriptor of the project (more information in 
