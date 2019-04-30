@@ -10,3 +10,5 @@ Currently, the validator supports the following types.
 * Virtual Network Function Descriptors ([VNFD](https://github.com/sonata-nfv/tng-schema/blob/master/function-descriptor/vnfd-schema.yml)).
 * Network Service Descriptors ([NSD](https://github.com/sonata-nfv/tng-schema/blob/master/service-descriptor/nsd-schema.yml)).
 * Tests descriptors ([TSTD](https://github.com/sonata-nfv/tng-schema/blob/master/test-descriptor/test-descriptor-schema.yml)).
+
+The schemas are saved locally in the folder `~/.tng-shema/`. Every time the `tng-sdk-validate` tool is invoked, the schemas will be download again but, if it is invoked offline, the validator will use the local schemas.
