@@ -1,5 +1,6 @@
 # Levels of validation
-The validator implements four validation levels: syntax, integrity, topology and custom rules.
+The validator implements four validation levels: syntax, integrity, topology and custom rules. The levels always follow an order, i.e. if integrity validation is chosen, the validator will make syntax first. In the same way, if topology is chosen, the tool will make syntax and integrity first.
+
 * **Syntax (-s):** It consists in check if the descriptor follows correctly the descriptor. In other words, the tool will ensure there are not non allowed fields and the required fields are present. 
 
 * **Integrity (-i):** Although the descriptors have all the necessary fields, it is possible that the values of them are wrong. For example, if one VNFD has the following section connection point (CP), the validator will not show syntax errors. However, it should rise the errors due to duplicate id. Integrity validation supports the user to detect errors in the values of the field content of the descriptor.
@@ -26,7 +27,7 @@ connection_points:
 The syntax validation is the same for all descriptors. Moreover, there are only one possible error: _Syntax is not OK_.
 ## Funtion Validation
 ### Errors
-* There are undeclared connection points (
+* There are undeclared connection points
 * There are problems with the sections: VLINK, virtual units, connection points
 * There are duplicated ports in CDUs
 * Fail building the graph
@@ -40,6 +41,8 @@ The syntax validation is the same for all descriptors. Moreover, there are only 
 * There are unused connection points
 
 ## Service validation
+Due to the fact that the services can be formed by VNF, the validator must check the correct form of the VNFDs in addition to NSD. However, it only check de VNFDs in integrity (or higher levels), in the syntax level only will check the NSD.
+
 ### Errors
 * VNF referenced does not exist
 * There are problems with sections: Connection points, virtual links, forwading graphs
@@ -61,5 +64,3 @@ The syntax validation is the same for all descriptors. Moreover, there are only 
 * Missing steps in phases
 
 ## Project validation
-###
-###
