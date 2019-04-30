@@ -12,3 +12,16 @@ Currently, the validator supports the following types.
 * Tests descriptors ([TSTD](https://github.com/sonata-nfv/tng-schema/blob/master/test-descriptor/test-descriptor-schema.yml)).
 
 The schemas are saved locally in the folder `~/.tng-shema/`. Every time the `tng-sdk-validate` tool is invoked, the schemas will be download again but, if it is invoked offline, the validator will use the local schemas.
+
+```
+# Example with connectivity
+Replacing schema file '/home/quobis/.tng-schema/service-descriptor/nsd-schema.yml'
+Replacing schema file '/home/quobis/.tng-schema/function-descriptor/vnfd-schema.yml'
+Replacing schema file '/home/quobis/.tng-schema/test-descriptor/test-schema.yml'
+
+#Example without connectivity
+There has had a problem in the connection and is not possible reload the schema. It will be used the stored schema in /home/quobis/.tng-schema/service-descriptor/nsd-schema.yml
+There has had a problem in the connection and is not possible reload the schema. It will be used the stored schema in /home/quobis/.tng-schema/function-descriptor/vnfd-schema.yml
+There has had a problem in the connection and is not possible reload the schema. It will be used the stored schema in /home/quobis/.tng-schema/test-descriptor/test-schema.yml
+
+```
