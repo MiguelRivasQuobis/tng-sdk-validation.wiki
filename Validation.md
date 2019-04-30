@@ -2,7 +2,8 @@
 The validator implements four validation levels: syntax, integrity, topology and custom rules.
 * **Syntax:** It consists in check if the descriptor follows correctly the descriptor. In other words, the tool will ensure there are not non allowed fields and the required fields are present. 
 
-* **Integrity:** Although the descriptors have all the necessary fields, it is possible that the values of them are wrong. For example, if one VNFD has the following section connection point (CP), the validator will not show syntax errors. However, it should rise the errors due to duplicate id.
+* **Integrity:** Although the descriptors have all the necessary fields, it is possible that the values of them are wrong. For example, if one VNFD has the following section connection point (CP), the validator will not show syntax errors. However, it should rise the errors due to duplicate id. Integrity validation supports the user to detect errors in the values of the field content of the descriptor.
+
 ```
 connection_points:
   - id: "mgmt"
@@ -15,14 +16,48 @@ connection_points:
     interface: "ipv4"
     type: "external"
 ```
-Integrity validation supports the user to detect errors in the values of the field content of the descriptor.
 
 * **Topology**: VNFD and NSD form networks which can have problems like loops, cycles, bottle-necks... Topology validation tries to detect the errors related with the structure of the network.
 
 * **Custom rules**: With the custom rules, the user can create requirements which must be acomplished by the descriptors. For example, memory, badwidth, number of CPUs...
 
 # Types of validation
+The syntax validation is the same for all descriptors. Moreover, there are only one possible error: _Syntax is not OK_.
 ## Funtion Validation
+### Integrity
+#### Errors
+* There are undeclared connection points
+* There are problems with the sections: VLINK, virtual units, connection points
+* There are duplicated ports in CDUs
+#### Warnings
+* VDU image is not accesible
+* There are unused connection points
+### Topology
+#### Errors
+* Fail building the graph
+* There are isolated units
+* There are loops
+* There are cycles
+#### Warnings
+* There are unused connection points
+
 ## Service validation
+### Errors
+* VNF referenced does not exist
+* There are problems with sections: Connection points, virtual links, forwading graphs
+* There are undeclared connection points in use
+* Error building topology graph
+* Topology graph is disconnected
+* Forwarding path is disrupted
+* Loops found in the topology
+### Warnings
+* There are unused connection points
+* Cycles found in forwarding path
+* There are unused vnfd connection points
+* There are isolated VNFDs (all CP unused)
 ## Test validation
+###
+###
 ## Project validation
+###
+###
